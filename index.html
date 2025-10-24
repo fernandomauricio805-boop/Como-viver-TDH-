@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Como viver com TDH — Informação, Dicas e Apoio</title>
+  <meta name="description" content="Blogue informativo sobre o TDH com dicas práticas, apoio emocional e histórias reais.">
+  <link rel="canonical" href="https://fernandomauricio.github.io/como-viver-com-tdh/">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <style>
+    :root{--blue:#2e89d2;--white:#ffffff;--dark-bg:#0d1117;--card-bg:#161b22;--text:#e6edf3;--muted:#9ca3af;--radius:12px}
+    @media (prefers-color-scheme: light){:root{--dark-bg:#f3f7fb;--card-bg:#fff;--text:#0f1724;--muted:#6b7280}}
+    *{box-sizing:border-box} body{margin:0;font-family:'Poppins',sans-serif;background:var(--dark-bg);color:var(--text);line-height:1.6}
+    nav{background:var(--card-bg);display:flex;justify-content:space-between;align-items:center;padding:10px 20px;position:sticky;top:0;z-index:40;border-bottom:2px solid rgba(255,255,255,0.03)}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--white);font-weight:700}
+    .brand img{height:42px}
+    .menu{display:flex;gap:12px;list-style:none;margin:0;padding:0}
+    .menu a{color:var(--text);text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:600}
+    header.hero{padding:64px 18px;text-align:center;background:linear-gradient(135deg,rgba(46,137,210,0.85),rgba(30,115,190,0.85)),url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;background-blend-mode:overlay;border-bottom:3px solid var(--blue)}
+    header.hero h1{margin:0;font-size:2.4rem}
+    header.hero p{margin-top:10px;color:var(--muted);max-width:780px;margin-left:auto;margin-right:auto}
+    main{max-width:1100px;margin:34px auto;padding:0 18px 60px}
+    h2{color:var(--blue);border-left:4px solid var(--blue);padding-left:10px;margin-bottom:12px}
+    .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+    .card{background:var(--card-bg);padding:16px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.5);border:1px solid rgba(255,255,255,0.03)}
+    .card img{width:100%;height:170px;object-fit:cover;border-radius:8px;margin-bottom:12px}
+    .btn{display:inline-block;background:linear-gradient(90deg,var(--blue),#1e73be);color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:700}
+    footer{padding:20px 14px;border-top:1px solid rgba(255,255,255,0.03);margin-top:36px;background:transparent;color:var(--muted)}
+    @media(max-width:900px){.menu{display:none}}
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="Como viver com TDH logo"><span style="color:var(--white)">Como viver com TDH</span></a>
+    <ul class="menu" id="mainMenu" role="menubar">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="artigos.html">Artigos</a></li>
+      <li><a href="contato.html">Contato</a></li>
+      <li><a href="definicoes.html">Definições</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <h1>Como viver com TDH</h1>
+    <p>Informação, dicas práticas e histórias reais para quem vive com o Transtorno de Défice de Atenção e Hiperatividade.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Artigos em destaque</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1584697964403-55b92d9e27cf?auto=format&fit=crop&w=1200&q=80" alt="Criança estudando">
+          <h3>Como identificar sinais de TDH</h3>
+          <p class="muted">Sinais em crianças, adolescentes e adultos — saiba quando procurar ajuda.</p>
+          <a class="btn" href="artigos.html#artigo1">Ler artigo</a>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80" alt="Pessoa a praticar mindfulness">
+          <h3>Dicas para melhorar o foco e a rotina</h3>
+          <p class="muted">Técnicas e estratégias práticas para aumentar a concentração.</p>
+          <a class="btn" href="artigos.html#artigo2">Ler artigo</a>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1200&q=80" alt="Família apoiando criança">
+          <h3>Como apoiar alguém com TDH</h3>
+          <p class="muted">Dicas de convivência, comunicação e suporte emocional.</p>
+          <a class="btn" href="artigos.html#artigo3">Ler artigo</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="depoimentos" style="margin-top:28px">
+      <h2>Depoimentos</h2>
+      <div class="grid">
+        <div class="card"><p class="muted">“Descobrir o TDH mudou a minha vida — com apoio aprendi a organizar-me.”</p></div>
+        <div class="card"><p class="muted">“Pequenas rotinas fizeram grande diferença no dia a dia do meu filho.”</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© <span id="year"></span> Como viver com TDH — Informação e Apoio.</div>
+    <div style="margin-top:10px">
+      <a href="#" aria-label="Facebook" style="margin-right:8px">Facebook</a>
+      <a href="#" aria-label="Instagram" style="margin-right:8px">Instagram</a>
+      <a href="#" aria-label="X/Twitter">X/Twitter</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    (function applySettings(){
+      try{
+        const s = JSON.parse(localStorage.getItem('vctdh_settings')||'{}');
+        if(s.theme==='light'){document.documentElement.style.setProperty('--dark-bg','#f3f7fb');document.documentElement.style.setProperty('--card-bg','#fff');document.documentElement.style.setProperty('--text','#0f1724')}
+        if(s.fontSize){document.documentElement.style.fontSize = s.fontSize + 'px'}
+      }catch(e){}
+    })();
+  </script>
+</body>
+</html>

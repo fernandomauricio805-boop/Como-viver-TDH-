@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Definições — Como viver com TDH</title>
+<link rel="canonical" href="https://fernandomauricio.github.io/como-viver-com-tdh/definicoes.html">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1220;--card:#111827;--text:#e6eef3;--muted:#9aa3b0;--accent:#2e89d2}
+@media (prefers-color-scheme: light){:root{--bg:#f3f7fb;--card:#fff;--text:#0f1724;--muted:#6b7280}}
+body{margin:0;font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:900px;margin:36px auto;padding:18px}
+.card{background:var(--card);padding:18px;border-radius:12px}
+label{display:block;margin-bottom:8px;color:var(--muted);font-weight:600}
+select,input[type="range"]{padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)}
+button{margin-top:12px;padding:10px 12px;border-radius:8px;border:0;background:var(--accent);color:#fff;font-weight:700}
+a.back{display:inline-block;margin-top:10px;color:var(--muted);text-decoration:none}
+</style>
+</head>
+<body>
+<div style="padding:12px 18px"><a href="index.html" class="back">← Voltar ao site</a></div>
+<div class="wrap">
+  <h1>Definições</h1>
+  <div class="card">
+    <label>Modo do tema</label>
+    <div style="display:flex;gap:12px;align-items:center">
+      <label><input type="radio" name="theme" value="dark"> Escuro (padrão)</label>
+      <label><input type="radio" name="theme" value="light"> Claro</label>
+      <label><input type="radio" name="theme" value="system"> Seguir sistema</label>
+    </div>
+    <label style="margin-top:12px">Tamanho da letra (px)</label>
+    <input id="fontRange" type="range" min="14" max="20" step="1" value="16">
+    <div style="margin-top:12px"><button id="saveBtn">Guardar definições</button></div>
+  </div>
+</div>
+<script>
+const themeRadios = document.querySelectorAll('input[name="theme"]');
+const fontRange = document.getElementById('fontRange');
+const saveBtn = document.getElementById('saveBtn');
+function applySettings(settings){
+  if(settings.theme==='light'){document.documentElement.style.setProperty('--bg','#f3f7fb');document.documentElement.style.setProperty('--card','#fff');document.documentElement.style.setProperty('--text','#0f1724')}
+  else if(settings.theme==='dark'){document.documentElement.style.setProperty('--bg','#0b1220');document.documentElement.style.setProperty('--card','#111827');document.documentElement.style.setProperty('--text','#e6eef3')}
+  else {document.documentElement.style.removeProperty('--bg');document.documentElement.style.removeProperty('--card');document.documentElement.style.removeProperty('--text')}
+  document.documentElement.style.fontSize = settings.fontSize + 'px';
+}
+function load(){const saved = JSON.parse(localStorage.getItem('vctdh_settings')||'{}');if(saved.theme) themeRadios.forEach(r=>r.checked=(r.value===saved.theme));else document.querySelector('input[value="dark"]').checked=true;fontRange.value=saved.fontSize||16;applySettings({theme:saved.theme||'dark',fontSize:saved.fontSize||16})}
+saveBtn.addEventListener('click',()=>{const theme = document.querySelector('input[name="theme"]:checked').value;const fontSize = Number(fontRange.value);const settings={theme,fontSize};localStorage.setItem('vctdh_settings',JSON.stringify(settings));applySettings(settings);saveBtn.textContent='Guardado ✓';setTimeout(()=>saveBtn.textContent='Guardar definições',1200)});
+window.addEventListener('DOMContentLoaded',load);
+</script>
+</body>
+</html>

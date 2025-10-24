@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Artigos — Como viver com TDH</title>
+  <meta name="description" content="Artigos sobre sinais, estratégias e convivência com o TDH.">
+  <link rel="canonical" href="https://fernandomauricio.github.io/como-viver-com-tdh/artigos.html">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <style>
+    :root{--blue:#2e89d2;--bg:#0b1220;--card:#111827;--text:#e6eef3;--muted:#9aa3b0;--radius:12px}
+    @media (prefers-color-scheme: light){:root{--bg:#f3f7fb;--card:#fff;--text:#0f1724;--muted:#6b7280}}
+    *{box-sizing:border-box} body{margin:0;font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text)}
+    nav{padding:12px 18px;background:var(--card);position:sticky;top:0;z-index:40}
+    .nav-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+    main{max-width:900px;margin:36px auto;padding:0 18px 60px}
+    .article{display:flex;gap:18px;align-items:flex-start;background:var(--card);padding:18px;border-radius:12px;margin-bottom:20px;border:1px solid rgba(255,255,255,0.03)}
+    .article img{width:280px;height:170px;object-fit:cover;border-radius:8px}
+    h1{color:var(--blue)}
+    h2{color:var(--blue);margin-top:0}
+    p{color:var(--text);line-height:1.7}
+    footer{padding:18px;text-align:center;color:var(--muted)}
+    @media(max-width:800px){.article{flex-direction:column}.article img{width:100%;height:220px}}
+  </style>
+</head>
+<body>
+  <nav><div class="nav-inner"><a href="index.html" style="color:var(--text);text-decoration:none;font-weight:700"><img src="assets/logo.svg" alt="logo" style="height:36px"></a><div><a href="index.html" style="color:var(--text);text-decoration:none;margin-right:12px">Início</a></div></div></nav>
+
+  <main>
+    <h1>Artigos</h1>
+
+    <article id="artigo1" class="article">
+      <img src="https://images.unsplash.com/photo-1584697964403-55b92d9e27cf?auto=format&fit=crop&w=1200&q=80" alt="Criança estudando">
+      <div>
+        <h2>Como identificar sinais de TDH</h2>
+        <p>O TDH manifesta-se por desatenção, impulsividade e, por vezes, hiperatividade. Em crianças, pode aparecer como dificuldade escolar, inquietude e interrupções frequentes. Em adultos, a desorganização e procrastinação são comuns. Se os sintomas comprometem a vida diária, procure avaliação profissional.</p>
+      </div>
+    </article>
+
+    <article id="artigo2" class="article">
+      <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80" alt="Pessoa meditando">
+      <div>
+        <h2>Dicas para melhorar foco e rotina</h2>
+        <p>Rotinas consistentes, técnicas como Pomodoro, listas visuais e ambientes sem distrações são eficazes. Praticar exercício regular e atenção plena (mindfulness) melhora a capacidade de concentração.</p>
+      </div>
+    </article>
+
+    <article id="artigo3" class="article">
+      <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1200&q=80" alt="Família reunida">
+      <div>
+        <h2>Convivendo com alguém com TDH</h2>
+        <p>Comunicação clara, reforço positivo e estruturas previsíveis ajudam. Apoiar no tratamento e celebrar pequenas conquistas é vital para autoestima e estabilidade.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Como viver com TDH</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
