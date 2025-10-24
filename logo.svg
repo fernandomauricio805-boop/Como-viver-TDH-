@@ -1,7 +1,22 @@
+<!-- assets/logo.svg -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60" role="img" aria-labelledby="logoTitle logoDesc">
-  <title id="logoTitle">Como viver com TDH</title>
-  <desc id="logoDesc">Logotipo Como viver com TDH — símbolo cérebro e lâmpada</desc>
-  <defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#2e89d2"/><stop offset="1" stop-color="#1e73be"/></linearGradient></defs>
-  <g transform="translate(6,6)"><rect width="48" height="48" rx="10" fill="url(#lg)"/><path d="M24 16a6 6 0 1 0 0 12 6 6 0 0 0 0-12z" fill="#fff" opacity="0.95"/><path d="M12 34c2-4 6-8 14-8s12 4 14 8" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></g>
-  <g transform="translate(70,36)" font-family="Poppins, sans-serif" font-weight="700"><text x="0" y="-6" fill="#ffffff" font-size="18">Como viver com</text><text x="0" y="14" fill="#ffffff" font-size="20">TDH</text></g>
+  <title id="logoTitle">Viver com TDH</title>
+  <desc id="logoDesc">Logotipo Viver com TDH — símbolo cérebro e lâmpada</desc>
+  <defs>
+    <linearGradient id="lg" x1="0" x2="1">
+      <stop offset="0" stop-color="#2e89d2"/>
+      <stop offset="1" stop-color="#1e73be"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(6,6)">
+    <rect width="48" height="48" rx="10" fill="url(#lg)"/>
+    <path d="M24 16a6 6 0 1 0 0 12 6 6 0 0 0 0-12z" fill="#fff" opacity="0.95"/>
+    <path d="M12 34c2-4 6-8 14-8s12 4 14 8" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(70,36)" font-family="Poppins, sans-serif" font-weight="700">
+    <text x="0" y="-6" fill="#ffffff" font-size="18">Viver com</text>
+    <text x="0" y="14" fill="#ffffff" font-size="20">TDH</text>
+  </g>
 </svg>
